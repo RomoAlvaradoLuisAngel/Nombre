@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es-mx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantillas</title>
+</head>
+<body>
+    <h1>Esta es mi primer plantilla con Flask y jinja2</h1>
+    <h4>Creado por: {{nombre}}</h4>
+    <ol>
+        {%for amigos in amigos%}
+        <li>{{amigos}}</li>
+    {% endfor %}
+    </ol>
+
+    <h1>Futbol</h1>
+    <h4>Creado por: {{dueno}}</h4>
+    <ol>
+    {%for Juga in Juga%}
+    <li>{{Juga}}</li>
+    {% endfor %}
+    </ol>>
+
+    <h1>El increible mundo de Gumball</h1>
+    <h4>Creado por: {{creador}}</h4>
+    <ol>
+    {%for personajes in personajes%}
+        <li>{{personajes}}</li>
+    {% endfor %}
+    </ol>
+
+    <h1>Liga MX</h1>
+    <h4>Creado por: {{duenos}}</h4>
+    <ol>
+    {%for grandes in grandes%}
+    <li>{{grandes}}</li>
+    {% endfor %}
+    </ol>>
+</body>
+</html>
